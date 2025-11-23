@@ -1,0 +1,51 @@
+product_name,price,rating,reviews,url,category,value_score,price_per_review,price_tier,is_popular,in_stock,stock_status
+Electronics Product 1,78.66,4.94,62,https://www.banggood.com/item-1000.html,Electronics,3.894,1.249,Mid-range ($50-100),FALSE,1,In Stock
+Electronics Product 2,185.83,4.55,351,https://www.banggood.com/item-1001.html,Electronics,8.594,0.528,Premium ($100-200),TRUE,0,Out of Stock
+Electronics Product 3,145.15,4.88,230,https://www.banggood.com/item-1002.html,Electronics,7.733,0.628,Premium ($100-200),FALSE,1,In Stock
+Electronics Product 4,120.35,4.79,240,https://www.banggood.com/item-1003.html,Electronics,9.552,0.499,Premium ($100-200),FALSE,1,In Stock
+Electronics Product 5,38.02,4.2,51,https://www.banggood.com/item-1004.html,Electronics,5.634,0.731,Budget (<$50),FALSE,1,In Stock
+Electronics Product 6,38.01,4.84,95,https://www.banggood.com/item-1005.html,Electronics,12.097,0.396,Budget (<$50),FALSE,1,In Stock
+Electronics Product 7,120.58,3.18,387,https://www.banggood.com/item-1006.html,Electronics,10.206,0.311,Premium ($100-200),TRUE,1,In Stock
+Electronics Product 8,170.11,3.39,221,https://www.banggood.com/item-1007.html,Electronics,4.404,0.766,Premium ($100-200),FALSE,0,Out of Stock
+Electronics Product 9,120.81,3.09,484,https://www.banggood.com/item-1008.html,Electronics,12.379,0.249,Premium ($100-200),TRUE,1,In Stock
+Electronics Product 10,120.58,3.65,406,https://www.banggood.com/item-1009.html,Electronics,12.29,0.296,Premium ($100-200),TRUE,1,In Stock
+Toys and Hobbies Product 1,12.83,3.78,230,https://www.banggood.com/item-1010.html,Toys & Hobbies,67.763,0.056,Budget (<$50),FALSE,1,In Stock
+Toys and Hobbies Product 2,189.4,3.54,236,https://www.banggood.com/item-1011.html,Toys & Hobbies,4.411,0.799,Premium ($100-200),FALSE,0,Out of Stock
+Toys and Hobbies Product 3,163.83,3.977826087,142,https://www.banggood.com/item-1012.html,Toys & Hobbies,3.448,1.146,Premium ($100-200),FALSE,1,In Stock
+Toys and Hobbies Product 4,48.5,3.977826087,170,https://www.banggood.com/item-1013.html,Toys & Hobbies,13.943,0.284,Budget (<$50),FALSE,1,In Stock
+Toys and Hobbies Product 5,42.82,3.56,28,https://www.banggood.com/item-1014.html,Toys & Hobbies,2.328,1.477,Budget (<$50),FALSE,1,In Stock
+Toys and Hobbies Product 6,43.11,4.09,35,https://www.banggood.com/item-1015.html,Toys & Hobbies,3.321,1.198,Budget (<$50),FALSE,1,In Stock
+Toys and Hobbies Product 7,65.59,3.28,12,https://www.banggood.com/item-1016.html,Toys & Hobbies,0.6,5.045,Mid-range ($50-100),FALSE,1,In Stock
+Toys and Hobbies Product 8,106.6,4.6,159,https://www.banggood.com/item-1017.html,Toys & Hobbies,6.861,0.666,Premium ($100-200),FALSE,1,In Stock
+Toys and Hobbies Product 9,89.34,3.15,326,https://www.banggood.com/item-1018.html,Toys & Hobbies,11.494,0.273,Mid-range ($50-100),FALSE,1,In Stock
+Toys and Hobbies Product 10,63.17,3.977826087,186,https://www.banggood.com/item-1019.html,Toys & Hobbies,11.712,0.338,Mid-range ($50-100),FALSE,1,In Stock
+Home and Garden Product 1,122.8,4.54,242,https://www.banggood.com/item-1020.html,Home & Garden,8.947,0.505,Premium ($100-200),FALSE,1,In Stock
+Home and Garden Product 2,34.95,3.4,85,https://www.banggood.com/item-1021.html,Home & Garden,8.269,0.406,Budget (<$50),FALSE,1,In Stock
+Home and Garden Product 3,63.34,3.01,283,https://www.banggood.com/item-1022.html,Home & Garden,13.449,0.223,Mid-range ($50-100),FALSE,1,In Stock
+Home and Garden Product 4,77.14,4.63,65,https://www.banggood.com/item-1023.html,Home & Garden,3.901,1.169,Mid-range ($50-100),FALSE,1,In Stock
+Home and Garden Product 5,93.83,4.41,169,https://www.banggood.com/item-1024.html,Home & Garden,7.943,0.552,Mid-range ($50-100),FALSE,1,In Stock
+Home and Garden Product 6,155.04,4.46,44,https://www.banggood.com/item-1025.html,Home & Garden,1.266,3.445,Premium ($100-200),FALSE,1,In Stock
+Home and Garden Product 7,46.14,4.54,61,https://www.banggood.com/item-1026.html,Home & Garden,6.002,0.744,Budget (<$50),FALSE,1,In Stock
+Home and Garden Product 8,104.65,3.15,440,https://www.banggood.com/item-1027.html,Home & Garden,13.244,0.237,Premium ($100-200),TRUE,1,In Stock
+Home and Garden Product 9,119.19,3.72,133,https://www.banggood.com/item-1028.html,Home & Garden,4.151,0.889,Premium ($100-200),FALSE,1,In Stock
+Home and Garden Product 10,17.64,3.23,283,https://www.banggood.com/item-1029.html,Home & Garden,51.819,0.062,Budget (<$50),FALSE,1,In Stock
+Sports and Outdoors Product 1,122,4.73,27,https://www.banggood.com/item-1030.html,Sports & Outdoors,1.047,4.357,Premium ($100-200),FALSE,1,In Stock
+Sports and Outdoors Product 2,40.72,4.25,107,https://www.banggood.com/item-1031.html,Sports & Outdoors,11.168,0.377,Budget (<$50),FALSE,1,In Stock
+Sports and Outdoors Product 3,21.1,3.66,43,https://www.banggood.com/item-1032.html,Sports & Outdoors,7.459,0.48,Budget (<$50),FALSE,1,In Stock
+Sports and Outdoors Product 4,185.49,3.977826087,339,https://www.banggood.com/item-1033.html,Sports & Outdoors,7.27,0.546,Premium ($100-200),TRUE,1,In Stock
+Sports and Outdoors Product 5,188.61,3.62,285,https://www.banggood.com/item-1034.html,Sports & Outdoors,5.47,0.659,Premium ($100-200),FALSE,0,Out of Stock
+Sports and Outdoors Product 6,159.36,3.65,445,https://www.banggood.com/item-1035.html,Sports & Outdoors,10.192,0.357,Premium ($100-200),TRUE,1,In Stock
+Sports and Outdoors Product 7,65.66,4.46,330,https://www.banggood.com/item-1036.html,Sports & Outdoors,22.415,0.198,Mid-range ($50-100),FALSE,1,In Stock
+Sports and Outdoors Product 8,27.17,4.28,127,https://www.banggood.com/item-1037.html,Sports & Outdoors,20.006,0.212,Budget (<$50),FALSE,1,In Stock
+Sports and Outdoors Product 9,136.27,4.77,347,https://www.banggood.com/item-1038.html,Sports & Outdoors,12.146,0.392,Premium ($100-200),TRUE,1,In Stock
+Sports and Outdoors Product 10,122,3.94,472,https://www.banggood.com/item-1039.html,Sports & Outdoors,15.243,0.258,Premium ($100-200),TRUE,1,In Stock
+Clothing and Accessories Product 1,31.7,3.24,230,https://www.banggood.com/item-1040.html,Clothing & Accessories,23.508,0.137,Budget (<$50),FALSE,1,In Stock
+Clothing and Accessories Product 2,101.1,4.43,189,https://www.banggood.com/item-1041.html,Clothing & Accessories,8.282,0.532,Premium ($100-200),FALSE,1,In Stock
+Clothing and Accessories Product 3,15.4,4.52,224,https://www.banggood.com/item-1042.html,Clothing & Accessories,65.745,0.068,Budget (<$50),FALSE,1,In Stock
+Clothing and Accessories Product 4,66.98,4.12,384,https://www.banggood.com/item-1043.html,Clothing & Accessories,23.62,0.174,Mid-range ($50-100),TRUE,0,Out of Stock
+Clothing and Accessories Product 5,57.13,4.54,376,https://www.banggood.com/item-1044.html,Clothing & Accessories,29.88,0.152,Mid-range ($50-100),TRUE,1,In Stock
+Clothing and Accessories Product 6,132.23,3.99,282,https://www.banggood.com/item-1045.html,Clothing & Accessories,8.509,0.467,Premium ($100-200),FALSE,1,In Stock
+Clothing and Accessories Product 7,66.98,4.05,445,https://www.banggood.com/item-1046.html,Clothing & Accessories,26.907,0.15,Mid-range ($50-100),TRUE,1,In Stock
+Clothing and Accessories Product 8,105.73,3.86,120,https://www.banggood.com/item-1047.html,Clothing & Accessories,4.381,0.874,Premium ($100-200),FALSE,1,In Stock
+Clothing and Accessories Product 9,110.69,3.05,115,https://www.banggood.com/item-1048.html,Clothing & Accessories,3.169,0.954,Premium ($100-200),FALSE,1,In Stock
+Clothing and Accessories Product 10,43.38,3.22,460,https://www.banggood.com/item-1049.html,Clothing & Accessories,34.145,0.094,Budget (<$50),TRUE,1,In Stock
